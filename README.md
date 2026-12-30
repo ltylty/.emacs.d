@@ -91,7 +91,7 @@
 | | `wgrep` | 在 grep 结果中直接编辑 |
 | **标记语言** | `markdown-mode` | Markdown 编辑支持 |
 | | `json-mode` | JSON 编辑支持 |
-| **搜索** | `color-rg` | 交互式 ripgrep 搜索前端（从 GitHub 安装） |
+| **搜索** | `deadgrep` | 交互式 ripgrep 搜索前端（从 GitHub 安装） |
 | **翻译** | `gt` | Bing + 有道词典翻译，选中即译 |
 | **SQL** | `sqlformat` | SQL 格式化 |
 | **终端** | `eshell-toggle` | 切换 Eshell 弹出终端 |
@@ -129,7 +129,7 @@
 | | `SPC fs` | 保存文件 |
 | | `SPC fr` | 最近文件列表 |
 | **搜索** | `SPC ss` | `consult-line` 搜索当前缓冲区 |
-| | `SPC sd/sp/sf` | `color-rg` 按范围搜索 |
+| | `SPC sd` | `deadgrep` 搜索（自动识别项目根目录） |
 | | `SPC si` | `consult-imenu` |
 | | `SPC so` | `consult-outline` |
 | | `SPC sm` | `consult-mark` 跳转到标记 |

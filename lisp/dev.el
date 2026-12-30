@@ -53,12 +53,7 @@
   :config
   (setq highlight-thing-exclude-thing-under-point t))
 
-(use-package color-rg :ensure t :defer t
-  :vc (:url "https://github.com/manateelazycat/color-rg" :branch "master" :rev :newest)
-  :custom
-  (color-rg-mac-load-path-from-shell nil)
-  (color-rg-search-ignore-rules nil)
-  (color-rg-search-no-ignore-file nil))
+(use-package deadgrep :ensure t :defer t)
 
 (use-package gt :ensure t :defer t
   :config
