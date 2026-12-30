@@ -38,7 +38,13 @@
   :init
   ;; Use Consult to select xref locations with preview
   (setq xref-show-xrefs-function #'consult-xref
-	    xref-show-definitions-function #'consult-xref))
+	    xref-show-definitions-function #'consult-xref)
+  :config
+  ;; Windows 下进程参数按系统 ANSI 代码页传递，rg 输出又是 UTF-8。
+  ;; 解码用 utf-8、编码用 locale，避免 consult-ripgrep 搜中文乱码/搜不到。
+  (when (eq system-type 'windows-nt)
+    (add-to-list 'process-coding-system-alist
+                 (cons "rg" (cons 'utf-8 locale-coding-system)))))
 
 (use-package vertico :ensure t :defer t
   :custom

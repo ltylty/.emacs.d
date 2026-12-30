@@ -86,7 +86,7 @@
     ;; project
     "pp" 'project-switch-project
     "pk" #'(lambda () (interactive) (project-kill-buffers) (tab-close))
-    "pf" 'project-find-file
+    "pf" 'consult-fd
     "pv" 'project-vc-dir
     "pe" 'project-eshell
     "pb" 'project-switch-to-buffer
