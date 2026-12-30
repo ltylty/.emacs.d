@@ -53,7 +53,13 @@
   :config
   (setq highlight-thing-exclude-thing-under-point t))
 
-(use-package deadgrep :ensure t :defer t)
+(use-package deadgrep :ensure t :defer t
+  :init
+  (defun deadgrep-current-directory ()
+    "Search the current directory with deadgrep, ignoring the project root."
+    (interactive)
+    (let ((deadgrep-project-root-function (lambda () default-directory)))
+      (call-interactively #'deadgrep))))
 
 (use-package gt :ensure t :defer t
   :config

@@ -129,7 +129,8 @@
 | | `SPC fs` | 保存文件 |
 | | `SPC fr` | 最近文件列表 |
 | **搜索** | `SPC ss` | `consult-line` 搜索当前缓冲区 |
-| | `SPC sd` | `deadgrep` 搜索（自动识别项目根目录） |
+| | `SPC sd` | `deadgrep` 搜索当前文件夹 |
+| | `SPC sp` | `deadgrep` 搜索项目根目录 |
 | | `SPC si` | `consult-imenu` |
 | | `SPC so` | `consult-outline` |
 | | `SPC sm` | `consult-mark` 跳转到标记 |

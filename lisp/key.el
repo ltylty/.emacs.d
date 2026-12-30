@@ -59,7 +59,8 @@
     "fr" 'recentf
     ;; search
     "ss" 'consult-line
-    "sd" 'deadgrep
+    "sd" 'deadgrep-current-directory
+    "sp" 'deadgrep
     "si" 'consult-imenu
     "so" 'consult-outline
     "sm" 'consult-mark
